@@ -1,0 +1,120 @@
+<html>
+
+<html  lang="en">
+
+<head>
+
+  <meta charset="utf-8" >
+
+  <meta name="viewport" content="width=device-width , initial-scale=1.0" >
+
+  <title>
+    
+    Gridiron Glory
+
+
+  </title>
+
+  <link 
+  href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&display=swap"
+   rel="stylesheet">
+
+  <style>
+
+   * {
+      box-sizing: border-box;
+      margin: 0;}
+    body {
+      font-family: 'Barlow Condensed', sans-serif;
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: white;
+      padding: 20px;}
+
+  header {
+      text-align: center;
+      margin-bottom: 40px;}
+
+    header h1 {
+      font-size: 3rem;
+      letter-spacing: 2px;
+   animation: fadeIn 2s ease-in-out;}
+
+    .contaner {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+
+      gap: 20px;}
+
+    .parts {
+      background-color: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      padding: 20px;
+      transition: transform 0.3s;}
+
+    .parts:hover {
+
+      transform: scale(1.05);}
+
+    .parts h2 {
+      font-size: 1.5rem;  margin-bottom: 10px;   }
+
+    .parts p {
+      font-size: 1rem;   line-height: 1.6;}
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;}
+ }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+
+      to { opacity: 1; transform: translateY(0); }}
+
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+  <h1>
+    Gridiron Glory
+  </h1>
+    <p>The heart and hustle of American Football</p></header>
+
+
+  <div class="contaner">
+
+
+  <div class="parts">
+
+      <h2>
+        What is American Football?
+      
+      </h2>
+      <p>American Football i a high-energy, strtegic sport played between two teams
+        It combines strength, speed, and teamwork to move the ball into the opponent's end zone.</p>
+    </div>
+    <div class="parts">
+      <h2>
+        Top Teams
+      
+      </h2>
+      <p>From the Kansas city chiefs to the Dallas Cowboys, every NFL team have its loyal fans and legendary moments.</p>
+    </div>
+
+ <div class="parts">
+
+      <h2>
+        Legendary Players
+    </h2>
+
+      <p>Names like Tom Brady, Jerry Rice, and Peyton Manning have left unforgettable marks in the game’s history.</p></div>
+    
+  </div>
+
+</body>
+
+</html>
